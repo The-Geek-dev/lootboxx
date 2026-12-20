@@ -22,3 +22,26 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment files (keep the example)
+.env
+.env.*
+!.env.example
+
+# Build and tool caches
+build
+coverage
+.vite
+*.tsbuildinfo
+.eslintcache
+.cache
+remotion/node_modules
+remotion/out
+
+# Supabase local state
+supabase/.temp
+supabase/.branches
+
+# OS junk
+Thumbs.db
+desktop.ini
